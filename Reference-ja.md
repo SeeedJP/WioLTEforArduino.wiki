@@ -4,7 +4,39 @@
 |:--|:--|
 |íËêî|[WioLTE::D38](Reference-ja#wiolted38)|
 ||[WioLTE::D39](Reference-ja#wiolted39)|
-
+||[WioLTE::D20](Reference-ja#wiolted20)|
+||[WioLTE::D19](Reference-ja#wiolted19)|
+||[WioLTE::SOCKET_TCP](Reference-ja#wioltesocket_tcp)|
+||[WioLTE::SOCKET_UDP](Reference-ja#wioltesocket_udp)|
+||[WIOLTE_D38](Reference-ja#wiolte_d38)|
+||[WIOLTE_D39](Reference-ja#wiolte_d39)|
+||[WIOLTE_D20](Reference-ja#wiolte_d20)|
+||[WIOLTE_D19](Reference-ja#wiolte_d19)|
+||[WIOLTE_TCP](Reference-ja#wiolte_tcp)|
+||[WIOLTE_UDP](Reference-ja#wiolte_udp)|
+|ä÷êî|[Init](Reference-ja#init)|
+||[LedSetRGB](Reference-ja#ledsetrgb)|
+||[PowerSupplyLTE](Reference-ja#powersupplylte)|
+||[PowerSupplyGNSS](Reference-ja#powersupplygnss)|
+||[PowerSupplyGrove](Reference-ja#powersupplygrove)|
+||[IsBusy](Reference-ja#isbusy)|
+||[TurnOnOrReset](Reference-ja#turnonorreset)|
+||[Sleep](Reference-ja#sleep)|
+||[Wakeup](Reference-ja#wakeup)|
+||[GetPhoneNumber](Reference-ja#getphonenumber)|
+||[GetReceivedSignalStrength](Reference-ja#getreceivedsignalstrength)|
+||[GetTime](Reference-ja#gettime)|
+||[SendSMS](Reference-ja#sendsms)|
+||[ReceiveSMS](Reference-ja#receivesms)|
+||[DeleteReceivedSMS](Reference-ja#deletereceivedsms)|
+||[Activate](Reference-ja#activate)|
+||[SyncTime](Reference-ja#synctime)|
+||[SocketOpen](Reference-ja#socketopen)|
+||[SocketSend](Reference-ja#socketsend)|
+||[SocketReceive](Reference-ja#socketreceive)|
+||[SocketClose](Reference-ja#socketclose)|
+||[HttpGet](Reference-ja#httpget)|
+||[HttpPost](Reference-ja#httppost)|
 
 ## íËêî
 
@@ -505,7 +537,7 @@ int HttpGet(const char* url, char* data, int dataSize)
 ### HttpPost
 
 ```cpp
-### bool HttpPost(const char* url, const char* data)
+bool HttpPost(const char* url, const char* data)
 ```
 
 #### à¯êî
