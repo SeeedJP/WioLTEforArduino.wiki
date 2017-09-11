@@ -1,5 +1,11 @@
 # リファレンスマニュアル
 
+|種類|識別子|
+|:--|:--|
+|定数|[WioLTE::D38](Reference-ja#wiolted38)|
+||[WioLTE::D39](Reference-ja#wiolted39)|
+
+
 ## 定数
 
 ### WioLTE::D38
