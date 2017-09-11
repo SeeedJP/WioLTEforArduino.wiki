@@ -4,11 +4,11 @@
 
 Wio LTEのプログラムは、Arduino IDEでプログラミング、コンパイル、書き込みすることができます。
 
-> パソコンにArduino IDEが入っていない場合は、[インストール](InstallArduinoIDE.ja.md)してください。
+> パソコンにArduino IDEが入っていない場合は、[インストール](InstallArduinoIDE-ja)してください。
 
 Arduino IDEを起動して、ツール > ボード の、Wio Tracker LTE が表示されていることを確認します。
 
-> Wio Tracker LTEが見つからない場合は、[Wio Tracker LTEボードの追加](AddWioLTEBoard.ja.md)が必要です。
+> Wio Tracker LTEが見つからない場合は、[Wio Tracker LTEボードの追加](AddWioLTEBoard-ja)が必要です。
 
 ![12](img/12.png)
 
@@ -32,11 +32,11 @@ Wio LTEのマイコンは、**DFUモード**と**通常モード**の2つのモードがあります。
 
 ![3](img/3.png)
 
-> "ほかのデバイス"配下に"STM32 BOOTLOADER"が表示されている場合は、[Wio Tracker LTEボードの追加](AddWioLTEBoard.ja.md)が必要です。
+> "ほかのデバイス"配下に"STM32 BOOTLOADER"が表示されている場合は、[Wio Tracker LTEボードの追加](AddWioLTEBoard-ja)が必要です。
 > 
 > ![8](img/8.png)
 
-> "ユニバーサルシリアルバスコントローラー"配下に"STM Device in DFU Mode"が表示されている場合は、[WinUSBデバイスドライバーに切り替え](ReplaceDriver.ja.md)が必要です。
+> "ユニバーサルシリアルバスコントローラー"配下に"STM Device in DFU Mode"が表示されている場合は、[WinUSBデバイスドライバーに切り替え](ReplaceDriver-ja)が必要です。
 > 
 > ![10](img/10.png)
 
@@ -46,6 +46,6 @@ Wio LTEのマイコンは、**DFUモード**と**通常モード**の2つのモードがあります。
 
 ![4](img/4.png)
 
-> "ほかのデバイス"配下に"STM32 Virtual ComPort in FS Mode"と表示されている場合は、[Virtual COM Portデバイスドライバーのインストール](InstallVCOMDriver.ja.md)が必要です。
+> "ほかのデバイス"配下に"STM32 Virtual ComPort in FS Mode"と表示されている場合は、[Virtual COM Portデバイスドライバーのインストール](InstallVCOMDriver-ja)が必要です。
 > 
 > ![7](img/7.png)

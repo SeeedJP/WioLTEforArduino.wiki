@@ -1,3 +1,3 @@
 # Wio LTE for Arduino
 
-[Japanese](Home.ja.md)
+[Japanese](Home-ja)
