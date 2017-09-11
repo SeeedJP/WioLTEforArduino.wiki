@@ -39,17 +39,18 @@ GroveコネクターとSTM32F4マイコン、LTEモジュールが載っており、Arduino IDEで素早く
 
 ## スケッチ例
 
-|内容|スケッチ例|
-|:--|:--|
-||basic/GetRSSI|
-||basic/GetTime|
-||basic/LedSetRGB|
-||grove/grove-button|
-||grove/grove-buzzer|
-||grove/grove-gps|
-||grove/grove-temperature-and-humidity-sensor|
-||grove/grove-ultrasonic-ranger|
-||sms/SendSMS|
-||sms/ReceiveSMS|
-||soracom/soracom-funnel|
-||soracom/soracom-harvest|
+|スケッチ例|内容|必要なもの|
+|:--|:--|:--|
+|basic/LedSetRGB|LEDをレインボー表示します。||
+|basic/GetRSSI|受信信号強度をシリアルモニタに表示します。||
+|basic/GetTime|NTPサーバーと日時同期して、日時をシリアルモニタに表示します。|SIM|
+|grove/grove-button|Grove - ボタンのON/OFFをシリアルモニタに表示します。|[Grove - ボタン](https://www.seeedstudio.com/Grove-Button-p-766.html)|
+|grove/grove-buzzer|Grove - ブザーを鳴らします。|[Grove - ブザー](https://www.seeedstudio.com/Grove-Buzzer-p-768.html)|
+|grove/grove-magnetic-switch|Grove - 磁石スイッチのON/OFFをシリアルモニタに表示します。|[Grove - 磁石スイッチ](https://www.seeedstudio.com/Grove-Magnetic-Switch-p-744.html)|
+|grove/grove-temperature-and-humidity-sensor|Grove - 温湿度センサーの温度、湿度をシリアルモニタに表示します。|[Grove - 温湿度センサー](https://www.seeedstudio.com/Grove-Temperature-%26-Humidity-Sensor-p-745.html)|
+|grove/grove-ultrasonic-ranger|Grove - 超音波距離センサーの距離をシリアルモニタに表示します。|[Grove - 超音波距離センサー](https://www.seeedstudio.com/Grove-Ultrasonic-Ranger-p-960.html)|
+|grove/grove-gps|Grove - GPSの位置情報をシリアルモニタに表示します。|[Grove - GPS](https://www.seeedstudio.com/Grove-GPS-p-959.html)|
+|sms/SendSMS|指定の電話番号へSMSを送信します。|SIM|
+|sms/ReceiveSMS|受信したSMSをシリアルモニタに表示します。|SIM|
+|soracom/soracom-funnel|Wio LTEの稼働時間をSORACOM Funnelへ送信します。|[SORACOM Air SIM](https://soracom.jp/services/air/cellular/), SORACOM Funnel|
+|soracom/soracom-harvest|Wio LTEの稼働時間をSORACOM Harvestへ送信します。|[SORACOM Air SIM](https://soracom.jp/services/air/cellular/), SORACOM Harvest|
