@@ -537,7 +537,7 @@ int HttpGet(const char* url, char* data, int dataSize)
 ### HttpPost
 
 ```cpp
-bool HttpPost(const char* url, const char* data)
+bool HttpPost(const char* url, const char* data, int* responseCode)
 ```
 
 #### 引数
@@ -546,6 +546,7 @@ bool HttpPost(const char* url, const char* data)
 |:--|:--|
 |url|接続するURL。例："http://test.co.jp", "https://test.co.jp" |
 |data|送信するデータ。|
+|responseCode|受信したHTTPレスポンスステータスコードを取得する変数。|
 
 #### 戻り値
 
