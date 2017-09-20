@@ -6,6 +6,10 @@
 ||[WioLTE::D39](Reference-ja#wiolted39)|
 ||[WioLTE::D20](Reference-ja#wiolted20)|
 ||[WioLTE::D19](Reference-ja#wiolted19)|
+||[WioLTE::A6](Reference-ja#wioltea6)|
+||[WioLTE::A7](Reference-ja#wioltea7)|
+||[WioLTE::A4](Reference-ja#wioltea4)|
+||[WioLTE::A5](Reference-ja#wioltea5)|
 ||[WioLTE::SOCKET_TCP](Reference-ja#wioltesocket_tcp)|
 ||[WioLTE::SOCKET_UDP](Reference-ja#wioltesocket_udp)|
 ||[WIOLTE_D38](Reference-ja#wiolte_d38)|
@@ -60,6 +64,26 @@ pinMode(), digitalRead(), digitalWrite()の引数に使用します。
 GroveコネクターピンD19(D20と同一コネクター)のピン番号です。
 pinMode(), digitalRead(), digitalWrite()の引数に使用します。
 
+### WioLTE::A6
+
+GroveコネクターピンA6のピン番号です。
+pinMode(), analogRead(), digitalRead(), digitalWrite()の引数に使用します。
+
+### WioLTE::A7
+
+GroveコネクターピンA7(A6と同一コネクター)のピン番号です。
+pinMode(), analogRead(), digitalRead(), digitalWrite()の引数に使用します。
+
+### WioLTE::A4
+
+GroveコネクターピンA4のピン番号です。
+pinMode(), analogRead(), digitalRead(), digitalWrite()の引数に使用します。
+
+### WioLTE::A5
+
+GroveコネクターピンA5(A4と同一コネクター)のピン番号です。
+pinMode(), analogRead(), digitalRead(), digitalWrite()の引数に使用します。
+
 ### WioLTE::SOCKET_TCP
 
 TCP通信の指定です。
@@ -85,6 +109,22 @@ WioLTE::D20の別名です。
 ### WIOLTE_D19
 
 WioLTE::D19の別名です。
+
+### WIOLTE_A6
+
+WioLTE::A6の別名です。
+
+### WIOLTE_A7
+
+WioLTE::A7の別名です。
+
+### WIOLTE_A4
+
+WioLTE::A4の別名です。
+
+### WIOLTE_A5
+
+WioLTE::A5の別名です。
 
 ### WIOLTE_TCP
 
