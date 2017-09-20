@@ -10,7 +10,7 @@ Arduino IDE‚ð‹N“®‚µ‚ÄAƒc[ƒ‹ > ƒ{[ƒh ‚ÌAWio Tracker LTE ‚ª•\Ž¦‚³‚ê‚Ä‚¢‚é‚±‚Æ‚
 
 > Wio Tracker LTE‚ªŒ©‚Â‚©‚ç‚È‚¢ê‡‚ÍA[Wio Tracker LTEƒ{[ƒh‚Ì’Ç‰Á](AddWioLTEBoard-ja)‚ª•K—v‚Å‚·B
 
-![12](img/12.png)
+![12](img-ja/12.png)
 
 ## Wio LTE‚Ìƒ‚[ƒh‚ÆƒfƒoƒCƒXƒhƒ‰ƒCƒo[‚Ì“®ìŠm”F
 
@@ -26,26 +26,26 @@ Wio LTE‚Ìƒ}ƒCƒRƒ“‚ÍA**DFUƒ‚[ƒh**‚Æ**’Êíƒ‚[ƒh**‚Ì2‚Â‚Ìƒ‚[ƒh‚ª‚ ‚è‚Ü‚·B
 
 ‚·‚Å‚ÉUSBƒP[ƒuƒ‹‚ªÚ‘±‚³‚ê‚Ä‚¢‚éê‡‚ÍA**BOOTƒ{ƒ^ƒ“**‚ð‰Ÿ‚µ‚È‚ª‚ç**RSTƒ{ƒ^ƒ“**‚ðƒNƒŠƒbƒN‚µ‚ÄADFUƒ‚[ƒh‚ÅÄ‹N“®‚³‚¹‚é‚±‚Æ‚ª‚Å‚«‚Ü‚·B
 
-![5](img/5.png) ![6](img/6.png)
+![5](img-ja/5.png) ![6](img-ja/6.png)
 
 ƒ}ƒCƒRƒ“‚ªDFUƒ‚[ƒh‚Å‹N“®‚·‚é‚ÆAƒfƒoƒCƒXƒ}ƒl[ƒWƒƒ[‚Ì"ƒ†ƒjƒo[ƒTƒ‹ƒVƒŠƒAƒ‹ƒoƒXƒfƒoƒCƒX"”z‰º‚É"STM32 BOOTLOADER"‚ª•\Ž¦‚³‚ê‚Ü‚·B
 
-![3](img/3.png)
+![3](img-ja/3.png)
 
 > "‚Ù‚©‚ÌƒfƒoƒCƒX"”z‰º‚É"STM32 BOOTLOADER"‚ª•\Ž¦‚³‚ê‚Ä‚¢‚éê‡‚ÍA[Wio Tracker LTEƒ{[ƒh‚Ì’Ç‰Á](AddWioLTEBoard-ja)‚ª•K—v‚Å‚·B
 > 
-> ![8](img/8.png)
+> ![8](img-ja/8.png)
 
 > "ƒ†ƒjƒo[ƒTƒ‹ƒVƒŠƒAƒ‹ƒoƒXƒRƒ“ƒgƒ[ƒ‰["”z‰º‚É"STM Device in DFU Mode"‚ª•\Ž¦‚³‚ê‚Ä‚¢‚éê‡‚ÍA[WinUSBƒfƒoƒCƒXƒhƒ‰ƒCƒo[‚ÉØ‚è‘Ö‚¦](ReplaceDriver-ja)‚ª•K—v‚Å‚·B
 > 
-> ![10](img/10.png)
+> ![10](img-ja/10.png)
 
 ### ’Êíƒ‚[ƒh
 
 ƒ}ƒCƒRƒ“‚ª’Êíƒ‚[ƒh‚Å‹N“®‚µ‚Ä‚¢‚é‚Æ‚«‚ÉUSBƒP[ƒuƒ‹‚ðÚ‘±‚·‚é‚ÆAƒfƒoƒCƒXƒ}ƒl[ƒWƒƒ[‚Ì"ƒ|[ƒg"”z‰º‚É"STMicroelectronics Virtual COM Port"‚ª•\Ž¦‚³‚ê‚Ü‚·B
 
-![4](img/4.png)
+![4](img-ja/4.png)
 
 > "‚Ù‚©‚ÌƒfƒoƒCƒX"”z‰º‚É"STM32 Virtual ComPort in FS Mode"‚Æ•\Ž¦‚³‚ê‚Ä‚¢‚éê‡‚ÍA[Virtual COM PortƒfƒoƒCƒXƒhƒ‰ƒCƒo[‚ÌƒCƒ“ƒXƒg[ƒ‹](InstallVCOMDriver-ja)‚ª•K—v‚Å‚·B
 > 
-> ![7](img/7.png)
+> ![7](img-ja/7.png)
