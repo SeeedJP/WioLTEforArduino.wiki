@@ -1,51 +1,61 @@
 # 開発環境のセットアップ
 
-## Arduino IDEの確認
+## Arduino IDEのインストールとセットアップ
 
-Wio LTEのプログラムは、Arduino IDEでプログラミング、コンパイル、書き込みすることができます。
+### Arduino IDEのインストール
 
-> パソコンにArduino IDEが入っていない場合は、[インストール](InstallArduinoIDE-ja)してください。
+パソコンにArduino IDEがインストールされていない場合は、[ArduinoのSoftwareサイト](https://www.arduino.cc/en/Main/Software)のDownload the Arduino IDEにあるARDUINO x.x.xをダウンロード、インストールしてください。
+Wio LTEはOnline IDEに対応していませんのでご注意ください。
 
-Arduino IDEを起動して、ツール > ボード の、Wio Tracker LTE が表示されていることを確認します。
+### Wio Tracker LTEボードの追加
 
-> Wio Tracker LTEが見つからない場合は、[Wio Tracker LTEボードの追加](AddWioLTEBoard-ja)が必要です。
+Arduino IDEを起動して、"ツール > ボード"に**Wio Tracker LTE**が表示されているか確認してください。
+Wio Tracker LTEが見つからない場合は、[Wio Tracker LTEボードの追加](AddWioLTEBoard-ja)を実施してください。
 
 ![12](img-ja/12.png)
 
-## Wio LTEのモードとデバイスドライバーの動作確認
+
+### Wio LTEライブラリの追加
+
+Arduino IDEの、"スケッチ > ライブラリをインクルード"に**WioLTEforArduino-x.x**が表示されているか確認してください。
+WioLTEforArduino-x.xが見つからない場合は、[Wio LTEライブラリの追加](AddWioLTELibrary-ja)を実施してください。
+
+## Wio LTEのモード切替とデバイスドライバーの動作確認
 
 Wio LTEのマイコンは、**DFUモード**と**通常モード**の2つのモードがあります。
-
 **DFUモード**はArduino IDEで作成したプログラムをマイコンへ書き込むときに使用するモードで、**通常モード**はマイコンへ書き込んだプログラムを実行するモードです。
 
-それぞれのモードが正しく動作しているか、必要なソフトウェアが入っているか、を確認しましょう。
+それぞれのモードが正しく動作することを確認します。
 
 ### DFUモード
 
-**BOOTボタン**を押しながら**USBコネクター**にUSBケーブルを接続すると、マイコンがDFU(Device Firmware Upgrade)モードで起動します。
-
-すでにUSBケーブルが接続されている場合は、**BOOTボタン**を押しながら**RSTボタン**をクリックして、DFUモードで再起動させることができます。
+**BOOTボタン**を押しながらUSBコネクターにUSBケーブルを接続すると、マイコンがDFU(Device Firmware Upgrade)モードで起動します。
+すでにUSBケーブルが接続されている場合は、**BOOTボタン**を押しながら**RSTボタン**をクリックすると、DFUモードで再起動します。
 
 ![5](img-ja/5.png) ![6](img-ja/6.png)
 
-マイコンがDFUモードで起動すると、デバイスマネージャーの"ユニバーサルシリアルバスデバイス"配下に"STM32 BOOTLOADER"が表示されます。
+マイコンをDFUモードで起動して、デバイスマネージャーの"ユニバーサルシリアルバスデバイス"配下に"STM32 BOOTLOADER"が表示されていれば正常です。
 
 ![3](img-ja/3.png)
 
-> "ほかのデバイス"配下に"STM32 BOOTLOADER"が表示されている場合は、[Wio Tracker LTEボードの追加](AddWioLTEBoard-ja)が必要です。
-> 
-> ![8](img-ja/8.png)
+"ほかのデバイス"配下に"STM32 BOOTLOADER"と表示されている場合は[Wio Tracker LTEボードの追加](AddWioLTEBoard-ja)を、"ユニバーサルシリアルバスコントローラー"配下に"STM Device in DFU Mode"と表示されている場合は[WinUSBデバイスドライバーに切り替え](ReplaceDriver-ja)を実施してください。
 
-> "ユニバーサルシリアルバスコントローラー"配下に"STM Device in DFU Mode"が表示されている場合は、[WinUSBデバイスドライバーに切り替え](ReplaceDriver-ja)が必要です。
-> 
-> ![10](img-ja/10.png)
+![8](img-ja/8.png) ![10](img-ja/10.png)
 
 ### 通常モード
 
-マイコンが通常モードで起動しているときにUSBケーブルを接続すると、デバイスマネージャーの"ポート"配下に"STMicroelectronics Virtual COM Port"が表示されます。
+ボタンを押さずにUSBコネクターにUSBケーブルを接続すると、マイコンが通常モードで起動します。
+すでにUSBケーブルが接続されている場合は、**RSTボタン**をクリックすると、DFUモードで再起動します。
+デバイスマネージャーの"ポート"配下に"STMicroelectronics Virtual COM Port"が表示されていれば正常です。
 
 ![4](img-ja/4.png)
 
-> "ほかのデバイス"配下に"STM32 Virtual ComPort in FS Mode"と表示されている場合は、[Virtual COM Portデバイスドライバーのインストール](InstallVCOMDriver-ja)が必要です。
-> 
-> ![7](img-ja/7.png)
+"ほかのデバイス"配下に"STM32 Virtual ComPort in FS Mode"と表示されている場合は、[Virtual COM Portデバイスドライバーのインストール](InstallVCOMDriver-ja)を実施してください。
+
+![7](img-ja/7.png)
+
+## プログラムの書き込み
+
+マイコンをDFUモードにしておき、スケッチ例にあるbasic/LedSetRGBを開いて書き込みます。Wio LTE上のLEDがカラフルに点灯すれば正常です。
+
+"dyld: Library now loaded: /opt/local/lib/libusb-1.0.0.dylib"と表示されて書き込みできない場合は、[libusb](Installlibusb-ja)をインストールしてください。
