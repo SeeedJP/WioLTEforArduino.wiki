@@ -37,7 +37,9 @@ Let's check each modes work properly.
 
 If you press the **BOOT button** when plugging in the USB cable, the microcontroller of Wio LTE will boot as DFU(Device Firmware Upgrade) mode.  
 If the USB cable plugged in already, press and hold the **BOOT button** and click on **RST button**. So, the microcontrolled will also boot as DFU mode.
-![5](img-ja/5.png) ![6](img-ja/6.png)
+
+![5](img-ja/5.png)  
+![6](img-ja/6.png)
 
 When the microcontrolled acting as DFU mode, you can find "STM32 BOOTLOADER" at "Universal Serial Device" part of Device Manager on your PC.
 
