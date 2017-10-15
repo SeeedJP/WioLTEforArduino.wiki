@@ -4,7 +4,7 @@ First of all, you need to install the latest [Arduino IDE](https://www.arduino.c
 Note: Online IDE doesn't support Wio LTE.
 
 ## Getting Wio Tracker LTE support on Arduino IDE
-Open your Arduino IDE, click on "Tool > Board". If you can find **Wio Tracker LTE**, you can skip this section.
+Open your Arduino IDE, click on "Tool > Board". If you can find **Wio Tracker LTE**, you can skip this section.  
 ![12](img-ja/12.png)
 
 ### Step.1 Setting your Arduino IDE
