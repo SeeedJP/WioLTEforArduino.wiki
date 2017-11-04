@@ -56,6 +56,6 @@ Wio LTEのマイコンは、**DFUモード**と**通常モード**の2つのモードがあります。
 
 ## プログラムの書き込み
 
-マイコンをDFUモードにしておき、スケッチ例にあるbasic/LedSetRGBを開いて書き込みます。Wio LTE上のLEDがカラフルに点灯すれば正常です。
+マイコンをDFUモードにしておき、スケッチ例にあるbasic/LedSetRGBを開いて書き込みます。書き込んだ後にRSTボタンをクリック（通常モードで動作）して、Wio LTE上のLEDがカラフルに点灯すれば正常です。
 
 "dyld: Library now loaded: /opt/local/lib/libusb-1.0.0.dylib"と表示されて書き込みできない場合は、[libusb](Installlibusb-ja)をインストールしてください。
