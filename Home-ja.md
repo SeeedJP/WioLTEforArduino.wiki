@@ -61,4 +61,6 @@ GroveコネクターとSTM32F4マイコン、LTEモジュールが載っており、Arduino IDEで素早く
 |sms/ReceiveSMS|受信したSMSをシリアルモニタに表示します。|SIM||
 |soracom/soracom-funnel|Wio LTEの稼働時間をSORACOM Funnelへ送信します。|[SORACOM Air SIM](https://soracom.jp/services/air/cellular/), [SORACOM Funnel](https://soracom.jp/services/funnel/)||
 |soracom/soracom-harvest|Wio LTEの稼働時間をSORACOM Harvestへ送信します。|[SORACOM Air SIM](https://soracom.jp/services/air/cellular/), [SORACOM Harvest](https://soracom.jp/services/harvest/)||
-|http/ifttt-webhook.ino|Wio LTEの稼働時間をIFTTTのWebhookへ送信します。|SIM, [IFTTT Webhook](https://ifttt.com/maker_webhooks)||
+|http/ifttt-webhook|Wio LTEの稼働時間をIFTTTのWebhookへ送信します。|SIM, [IFTTT Webhook](https://ifttt.com/maker_webhooks)||
+|mqtt/mqtt-client|Wio LTEの稼働時間をMQTTブローカーへ送信します。|SIM, MQTT Broker||
+
