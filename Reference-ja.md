@@ -361,7 +361,7 @@ bool SendSMS(const char* dialNumber, const char* message)
 ### ReceiveSMS
 
 ```cpp
-int ReceiveSMS(char* message, int messageSize)
+int ReceiveSMS(char* message, int messageSize, char* dialNumber = NULL, int dialNumberSize = 0)
 ```
 
 #### 引数
@@ -370,6 +370,8 @@ int ReceiveSMS(char* message, int messageSize)
 |:--|:--|
 |message|ショートメッセージを取得する変数。文字列。|
 |messageSize|messageのバイト数。|
+|dialNumber|発信元の電話番号を取得する変数。文字列。|
+|dialNumberSize|dialNumberのバイト数。|
 
 #### 戻り値
 
