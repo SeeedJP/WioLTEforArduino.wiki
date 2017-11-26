@@ -16,6 +16,10 @@
 ||[WIOLTE_D39](Reference-ja#wiolte_d39)|
 ||[WIOLTE_D20](Reference-ja#wiolte_d20)|
 ||[WIOLTE_D19](Reference-ja#wiolte_d19)|
+||[WioLTE_A6](Reference-ja#wiolte_a6)|
+||[WioLTE_A7](Reference-ja#wiolte_a7)|
+||[WioLTE_A4](Reference-ja#wiolte_a4)|
+||[WioLTE_A5](Reference-ja#wiolte_a5)|
 ||[WIOLTE_TCP](Reference-ja#wiolte_tcp)|
 ||[WIOLTE_UDP](Reference-ja#wiolte_udp)|
 |ä÷êî|[Init](Reference-ja#init)|
