@@ -1,8 +1,9 @@
 # Wio LTEライブラリの追加
 
-1. 最新のWio LTE for ArduinoのSource code(zip)を[GitHub](https://github.com/SeeedJP/WioLTEforArduino/releases)からダウンロードしておきます。
 1. Arduino IDEを起動します。
-1. スケッチ > ライブラリをインクルード > .ZIP形式のライブラリをインストール を選択し、ダウンロードしておいたWio LTE for Arduinoのzipファイルを開きます。
+1. スケッチ > ライブラリをインクルード > ライブラリを管理...
+    1. "検索をフィルタ…" と書いてあるテキストボックスへ **wio lte** を入力
+    1. **Wio LTE for Arduino** が表示されるので、クリックしたときに表示される「インストール」をクリック
 
 ### 上記手順の動画 (クリックでYouTubeへ移動します)
 
