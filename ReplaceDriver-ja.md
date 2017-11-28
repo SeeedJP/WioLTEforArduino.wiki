@@ -1,8 +1,12 @@
-# WinUSBƒfƒoƒCƒXƒhƒ‰ƒCƒo[‚ÉØ‚è‘Ö‚¦
+# WinUSBãƒ‡ãƒã‚¤ã‚¹ãƒ‰ãƒ©ã‚¤ãƒãƒ¼ã«åˆ‡ã‚Šæ›¿ãˆ
 
-1. [ZadigƒTƒCƒg](http://zadig.akeo.ie/)‚ÌDownload‚É‚ ‚éZadig 2.3‚ğƒNƒŠƒbƒN‚µ‚ÄAzadig-2.3.exe‚ğ“üè‚µ‚Ü‚·B
-1. Wio LTE‚ğDFUƒ‚[ƒh‚ÅÚ‘±‚µ‚Ü‚·B
-1. zadig-2.3.exe‚ğ‹N“®‚µ‚Ü‚·B
-1. Options > List All Devices ‚ğ‘I‘ğ‚µ‚Ü‚·B
-1. STM32 BOOTLOADER ‚ğ‘I‚ñ‚ÅADriver—“‚Ì¶‚ğSTTub30A‰E‚ğWinUSB‚É•ÏX‚µ‚Ä‚©‚çAReplace Driver‚ğƒNƒŠƒbƒN‚µ‚Ü‚·B
+1. [Zadigã‚µã‚¤ãƒˆ](http://zadig.akeo.ie/)ã®Downloadã«ã‚ã‚‹Zadig 2.3ã‚’ã‚¯ãƒªãƒƒã‚¯ã—ã¦ã€zadig-2.3.exeã‚’å…¥æ‰‹ã—ã¾ã™ã€‚
+1. Wio LTEã‚’DFUãƒ¢ãƒ¼ãƒ‰ã§æ¥ç¶šã—ã¾ã™ã€‚
+1. zadig-2.3.exeã‚’èµ·å‹•ã—ã¾ã™ã€‚
+1. Options > List All Devices ã‚’é¸æŠã—ã¾ã™ã€‚
+1. STM32 BOOTLOADER ã‚’é¸ã‚“ã§ã€Driveræ¬„ã®å·¦ã‚’STTub30ã€å³ã‚’WinUSBã«å¤‰æ›´ã—ã¦ã‹ã‚‰ã€Replace Driverã‚’ã‚¯ãƒªãƒƒã‚¯ã—ã¾ã™ã€‚
 ![11](img/11.png)
+
+### ä¸Šè¨˜æ‰‹é †ã®å‹•ç”» (ã‚¯ãƒªãƒƒã‚¯ã§YouTubeã¸ç§»å‹•ã—ã¾ã™)
+
+[![How to install DFU driver for Wio LTE on Windows](http://img.youtube.com/vi/CS2_AUyjXdA/0.jpg)](http://www.youtube.com/watch?v=CS2_AUyjXdA)
