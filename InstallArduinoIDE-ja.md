@@ -1,4 +1,14 @@
-# Arduino IDE‚ÌƒCƒ“ƒXƒg[ƒ‹
+# Arduino IDEã®ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«
 
-1. [Arduino‚ÌSoftwareƒTƒCƒg](https://www.arduino.cc/en/Main/Software)‚ÌDownload the Arduino IDE‚É‚ ‚éWindows Installer‚ğƒNƒŠƒbƒN‚µ‚ÄAarduino-1.8.4-windows.exe‚ğ“üè‚µ‚Ü‚·B
-1. arduino-1.8.4-windows.exe‚ğÀs‚µ‚Ü‚·B
+1. [Arduinoã®Softwareã‚µã‚¤ãƒˆ](https://www.arduino.cc/en/Main/Software)ã®Download the Arduino IDEã«ã‚ã‚‹Windows Installerã‚’ã‚¯ãƒªãƒƒã‚¯ã—ã¦ã€arduino-1.8.4-windows.exeã‚’å…¥æ‰‹ã—ã¾ã™ã€‚
+1. arduino-1.8.4-windows.exeã‚’å®Ÿè¡Œã—ã¾ã™ã€‚
+
+### ä¸Šè¨˜æ‰‹é †ã®å‹•ç”» (ã‚¯ãƒªãƒƒã‚¯ã§YouTubeã¸ç§»å‹•ã—ã¾ã™)
+
+Arduino IDE ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰æ‰‹é †
+
+[![How to Download Arduino IDE from Internet](http://img.youtube.com/vi/Bo7MJd6W3fA/0.jpg)](http://www.youtube.com/watch?v=Bo7MJd6W3fA)
+
+Arduino IDE ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«æ–¹æ³•
+
+[![How to install Arduino IDE on Windows](http://img.youtube.com/vi/tiRLnwLl-7k/0.jpg)](http://www.youtube.com/watch?v=tiRLnwLl-7k)
