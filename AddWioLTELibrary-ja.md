@@ -1,5 +1,9 @@
-# Wio LTEƒ‰ƒCƒuƒ‰ƒŠ‚Ì’Ç‰Á
+# Wio LTEãƒ©ã‚¤ãƒ–ãƒ©ãƒªã®è¿½åŠ 
 
-1. ÅV‚ÌWio LTE for Arduino‚ÌSource code(zip)‚ð[GitHub](https://github.com/SeeedJP/WioLTEforArduino/releases)‚©‚çƒ_ƒEƒ“ƒ[ƒh‚µ‚Ä‚¨‚«‚Ü‚·B
-1. Arduino IDE‚ð‹N“®‚µ‚Ü‚·B
-1. ƒXƒPƒbƒ` > ƒ‰ƒCƒuƒ‰ƒŠ‚ðƒCƒ“ƒNƒ‹[ƒh > .ZIPŒ`Ž®‚Ìƒ‰ƒCƒuƒ‰ƒŠ‚ðƒCƒ“ƒXƒg[ƒ‹ ‚ð‘I‘ð‚µAƒ_ƒEƒ“ƒ[ƒh‚µ‚Ä‚¨‚¢‚½Wio LTE for Arduino‚Ìzipƒtƒ@ƒCƒ‹‚ðŠJ‚«‚Ü‚·B
+1. æœ€æ–°ã®Wio LTE for Arduinoã®Source code(zip)ã‚’[GitHub](https://github.com/SeeedJP/WioLTEforArduino/releases)ã‹ã‚‰ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã—ã¦ãŠãã¾ã™ã€‚
+1. Arduino IDEã‚’èµ·å‹•ã—ã¾ã™ã€‚
+1. ã‚¹ã‚±ãƒƒãƒ > ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã‚’ã‚¤ãƒ³ã‚¯ãƒ«ãƒ¼ãƒ‰ > .ZIPå½¢å¼ã®ãƒ©ã‚¤ãƒ–ãƒ©ãƒªã‚’ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ« ã‚’é¸æŠžã—ã€ãƒ€ã‚¦ãƒ³ãƒ­ãƒ¼ãƒ‰ã—ã¦ãŠã„ãŸWio LTE for Arduinoã®zipãƒ•ã‚¡ã‚¤ãƒ«ã‚’é–‹ãã¾ã™ã€‚
+
+### ä¸Šè¨˜æ‰‹é †ã®å‹•ç”» (ã‚¯ãƒªãƒƒã‚¯ã§YouTubeã¸ç§»å‹•ã—ã¾ã™)
+
+[![How to install Library of Wio LTE (Windows / macOS)](http://img.youtube.com/vi/PEVwPkEnXkc/0.jpg)](http://www.youtube.com/watch?v=PEVwPkEnXkc)
