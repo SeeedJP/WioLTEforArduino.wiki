@@ -12,3 +12,7 @@ INFORMATION CONTAINED HEREIN IN CONNECTION WITH THEIR PRODUCTS.
 1. 上記の文章を確認の上、同意できる場合は[stsw-stm32102.zip](stsw-stm32102/stsw-stm32102.zip)をダウンロードして解凍、en.stsw-stm32102.zipを入手してください。
 1. en.stsw-stm32102.zipを解凍して、VCP_V1.4.0_Setup.exeを実行します。すると、C:\Program Files (x86)\STMicroelectronics\Software\Virtual comport driver にデバイスドライバーのインストールファイルが配置されます。
 1. C:\Program Files (x86)\STMicroelectronics\Software\Virtual comport driver\Win8\dpinst_amd64.exe を実行します。これで、Visual COM Portデバイスドライバーがインストールされます。
+
+### 上記手順の動画 (クリックでYouTubeへ移動します)
+
+[![How to install VCOMPort Driver on Windows](http://img.youtube.com/vi/RCPpMp2TXZc/0.jpg)](http://www.youtube.com/watch?v=RCPpMp2TXZc)
