@@ -1,7 +1,11 @@
-# Wio Tracker LTEƒ{[ƒh‚Ì’Ç‰Á
+# Wio Tracker LTEãƒœãƒ¼ãƒ‰ã®è¿½åŠ 
 
-1. Arduino IDE‚ğ‹N“®‚µ‚Ü‚·B
-1. ƒtƒ@ƒCƒ‹ > ŠÂ‹«İ’è ‚Ì İ’èƒ^ƒu ‚É‚ ‚é"’Ç‰Á‚Ìƒ{[ƒhƒ}ƒl[ƒWƒƒ‚ÌURL:"‚ÉAhttps://raw.githubusercontent.com/Seeed-Studio/Seeed_Platform/master/package_seeeduino_boards_index.json ‚ğ“ü—Í‚µ‚Ü‚·B
+1. Arduino IDEã‚’èµ·å‹•ã—ã¾ã™ã€‚
+1. ãƒ•ã‚¡ã‚¤ãƒ« > ç’°å¢ƒè¨­å®š ã® è¨­å®šã‚¿ãƒ– ã«ã‚ã‚‹"è¿½åŠ ã®ãƒœãƒ¼ãƒ‰ãƒãƒãƒ¼ã‚¸ãƒ£ã®URL:"ã«ã€https://raw.githubusercontent.com/Seeed-Studio/Seeed_Platform/master/package_seeeduino_boards_index.json ã‚’å…¥åŠ›ã—ã¾ã™ã€‚
 ![9](img-ja/9.png)
-1. ƒc[ƒ‹ > ƒ{[ƒh > ƒ{[ƒhƒ}ƒl[ƒWƒƒ ‚ÅASeeed STM32F4 Boards by Seeed Studio ‚ğ‘I‘ğ‚µAƒCƒ“ƒXƒg[ƒ‹‚ğƒNƒŠƒbƒN‚µ‚Ü‚·B
+1. ãƒ„ãƒ¼ãƒ« > ãƒœãƒ¼ãƒ‰ > ãƒœãƒ¼ãƒ‰ãƒãƒãƒ¼ã‚¸ãƒ£ ã§ã€Seeed STM32F4 Boards by Seeed Studio ã‚’é¸æŠã—ã€ã‚¤ãƒ³ã‚¹ãƒˆãƒ¼ãƒ«ã‚’ã‚¯ãƒªãƒƒã‚¯ã—ã¾ã™ã€‚
 ![2](img-ja/2.png)
+
+### ä¸Šè¨˜æ‰‹é †ã®å‹•ç”» (ã‚¯ãƒªãƒƒã‚¯ã§YouTubeã¸ç§»å‹•ã—ã¾ã™)
+
+[![How to install Wio LTE board to Arduino IDE (Windows / macOS)](http://img.youtube.com/vi/um75WzDJbfo/0.jpg)](http://www.youtube.com/watch?v=um75WzDJbfo)
