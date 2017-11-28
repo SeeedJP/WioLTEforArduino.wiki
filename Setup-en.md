@@ -22,10 +22,11 @@ You will get many board that named with Seeed xxxx. Click "Seeed STM32F4 Boards 
 ![2](img-en/2.png)
 
 ## Adding Wio LTE library onto your IDE
-Open your Arduino IDE, click on "Sketch > IncludeLibrary". If you can find **WioLTEforArduino-x.x**, you can skip this section.
+Open your Arduino IDE, click on "Sketch > IncludeLibrary". If you can find **Wio LTE for Arduino**, you can skip this section.
 
-1. Please downlad a "Source code(zip)" of Wio LTE for Arduino from [GitHub](https://github.com/SeeedJP/WioLTEforArduino/releases).
-1. Click on Sketch > Include Library > Add .ZIP Library... You will be prompted to select the library you would like to add. Navigate to the .zip file's location and open it.
+1. Click on Sketch > Include Library > Manage Libararies... You will be prompted to select the library you would like to add.
+1. Please enter "Wio LTE" on the "Filter your search..." box, then the "Wio LTE for Arduino" appeared. Click on the column, and then press "Install" button.
+1. When the status comes "INSTALLED", pless "Close" button and close the dialog.
 
 ## How to choose the mode on Wio LTE, and check the device driver
 The microcontrolled of Wio LTE have 2 modes, **DFU mode** and **Normal mode**.
