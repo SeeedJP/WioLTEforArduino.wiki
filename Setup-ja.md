@@ -34,11 +34,11 @@ Wio LTEのマイコンは、**DFUモード**と**通常モード**の2つのモ�
 
 ![5](img-ja/5.png) ![6](img-ja/6.png)
 
-マイコンをDFUモードで起動して、デバイスマネージャーの"ユニバーサルシリアルバスデバイス"配下に"STM32 BOOTLOADER"が表示されていれば正常です。
+マイコンをDFUモードで起動して、デバイスマネージャーに**ユニバーサルシリアルバスデバイス > STM32 BOOTLOADER**が表示されていれば正常です。
 
 ![3](img-ja/3.png)
 
-"ほかのデバイス"配下に"STM32 BOOTLOADER"と表示されている場合は[Wio Tracker LTEボードの追加](AddWioLTEBoard-ja)を、"ユニバーサルシリアルバスコントローラー"配下に"STM Device in DFU Mode"と表示されている場合は[WinUSBデバイスドライバーに切り替え](ReplaceDriver-ja)を実施してください。
+下図のように、**ほかのデバイス > STM32 BOOTLOADER**と表示されていたり、**ユニバーサルシリアルバスコントローラー > STM Device in DFU Mode**と表示されている場合は[WinUSBデバイスドライバーに切り替え](ReplaceDriver-ja)を実施してください。
 
 ![8](img-ja/8.png) ![10](img-ja/10.png)
 
@@ -46,11 +46,11 @@ Wio LTEのマイコンは、**DFUモード**と**通常モード**の2つのモ�
 
 ボタンを押さずにUSBコネクターにUSBケーブルを接続すると、マイコンが通常モードで起動します。
 すでにUSBケーブルが接続されている場合は、**RSTボタン**をクリックすると、通常モードで再起動します。
-デバイスマネージャーの"ポート"配下に"STMicroelectronics Virtual COM Port"が表示されていれば正常です。
+デバイスマネージャーに**ポート > STMicroelectronics Virtual COM Port**が表示されていれば正常です。
 
 ![4](img-ja/4.png)
 
-"ほかのデバイス"配下に"STM32 Virtual ComPort in FS Mode"と表示されている場合は、[Virtual COM Portデバイスドライバーのインストール](InstallVCOMDriver-ja)を実施してください。
+下図のように、**ほかのデバイス > STM32 Virtual ComPort in FS Mode**と表示されている場合は、[Virtual COM Portデバイスドライバーのインストール](InstallVCOMDriver-ja)を実施してください。
 
 ![7](img-ja/7.png)
 
