@@ -29,8 +29,11 @@
 ||[PowerSupplyGrove](Reference-ja#powersupplygrove)|
 ||[IsBusy](Reference-ja#isbusy)|
 ||[TurnOnOrReset](Reference-ja#turnonorreset)|
+||[TurnOff](Reference-ja#turnoff)|
 ||[Sleep](Reference-ja#sleep)|
 ||[Wakeup](Reference-ja#wakeup)|
+||[GetIMEI](Reference-ja#Getimei)|
+||[GetIMSI](Reference-ja#Getimsi)|
 ||[GetPhoneNumber](Reference-ja#getphonenumber)|
 ||[GetReceivedSignalStrength](Reference-ja#getreceivedsignalstrength)|
 ||[GetTime](Reference-ja#gettime)|
@@ -39,6 +42,7 @@
 ||[DeleteReceivedSMS](Reference-ja#deletereceivedsms)|
 ||[Activate](Reference-ja#activate)|
 ||[SyncTime](Reference-ja#synctime)|
+||[GetLocation](Reference-ja#getlocation)|
 ||[SocketOpen](Reference-ja#socketopen)|
 ||[SocketSend](Reference-ja#socketsend)|
 ||[SocketReceive](Reference-ja#socketreceive)|
@@ -256,6 +260,22 @@ LTEƒ‚ƒWƒ…[ƒ‹‚ª“dŒ¹ƒIƒ“‚µ‚Ä‚¢‚È‚¢‚Æ‚«‚Í“dŒ¹ƒIƒ“A“dŒ¹ƒIƒ“‚µ‚Ä‚¢‚é‚Æ‚«‚ÍƒŠƒZƒbƒg‚
 –{ŠÖ”‚ğÀs‚·‚é‘O‚ÉALTEƒ‚ƒWƒ…[ƒ‹‚Ö“dŒ¹‹Ÿ‹‹iPowerSupplyLTEj‚µ‚Ä‚­‚¾‚³‚¢B
 –{ŠÖ”‚ğÀs‚µ‚½Œã‚ÌALTEƒ‚ƒWƒ…[ƒ‹‚Ì‘€ì‚Í5•bˆÈã‘Ò‚Á‚Ä‚­‚¾‚³‚¢BiLTEƒ‚ƒWƒ…[ƒ‹‚Ì“®ì‚ªˆÀ’è‚·‚é‚Ü‚Å‘Ò‚ÂBj
 
+### TurnOff
+
+```cpp
+bool TurnOff()
+```
+
+#### –ß‚è’l
+
+|à–¾|
+|:--|
+|¬Œ÷‚µ‚½‚Æ‚«‚ÍtrueA¸”s‚µ‚½‚Æ‚«‚Ífalse‚ğ•Ô‚µ‚Ü‚·B|
+
+#### à–¾
+
+Wio LTEã‚ÌLTEƒ‚ƒWƒ…[ƒ‹‚ğ’â~‘€ì‚µ‚Ü‚·B
+
 ### Sleep
 
 ```cpp
@@ -276,6 +296,52 @@ bool Wakeup()
 #### à–¾
 
 LTEƒ‚ƒWƒ…[ƒ‹‚ğÈ“d—Íƒ‚[ƒh‚©‚ç’Êíƒ‚[ƒh‚É•œ‹A‚µ‚Ü‚·B
+
+### GetIMEI
+
+```cpp
+int GetIMEI(char* imei, int imeiSize)
+```
+
+#### ˆø”
+
+|ˆø”|à–¾|
+|:--|:--|
+|imei|IMEI‚ğæ“¾‚·‚é•Ï”B•¶š—ñB|
+|imeiSize|imei‚ÌƒoƒCƒg”B|
+
+#### –ß‚è’l
+
+|à–¾|
+|:--|
+|¬Œ÷‚µ‚½‚Æ‚«‚ÍIMEI‚Ì•¶š”A¸”s‚µ‚½‚Æ‚«‚Íƒ}ƒCƒiƒX’l‚ğ•Ô‚µ‚Ü‚·B|
+
+#### à–¾
+
+Wio LTE‚ÌIMEI‚ğæ“¾‚µ‚Ü‚·B
+
+### GetIMSI
+
+```cpp
+int GetIMSI(char* imsi, int imsiSize)
+```
+
+#### ˆø”
+
+|ˆø”|à–¾|
+|:--|:--|
+|imsi|IMSI‚ğæ“¾‚·‚é•Ï”B•¶š—ñB|
+|imsiSize|imsi‚ÌƒoƒCƒg”B|
+
+#### –ß‚è’l
+
+|à–¾|
+|:--|
+|¬Œ÷‚µ‚½‚Æ‚«‚ÍIMSI‚Ì•¶š”A¸”s‚µ‚½‚Æ‚«‚Íƒ}ƒCƒiƒX’l‚ğ•Ô‚µ‚Ü‚·B|
+
+#### à–¾
+
+Wio LTE‚Éæ‚è•t‚¯‚ç‚ê‚½SIM‚ÌIMSI‚ğæ“¾‚µ‚Ü‚·B
 
 ### GetPhoneNumber
 
@@ -452,6 +518,29 @@ bool SyncTime(const char* host)
 #### à–¾
 
 LTEƒ‚ƒWƒ…[ƒ‹‚Ì“ú‚ğAw’è‚µ‚½NTPƒT[ƒo[‚Ì“ú‚É‡‚í‚¹‚Ü‚·B
+
+### GetLocation
+
+```cpp
+bool GetLocation(double* longitude, double* latitude)
+```
+
+#### ˆø”
+
+|ˆø”|à–¾|
+|:--|:--|
+|longitude|Œo“xB|
+|latitude|ˆÜ“xB|
+
+#### –ß‚è’l
+
+|à–¾|
+|:--|
+|¬Œ÷‚µ‚½‚Æ‚«‚ÍtrueA¸”s‚µ‚½‚Æ‚«‚Ífalse‚ğ•Ô‚µ‚Ü‚·B|
+
+#### à–¾
+
+Ú‘±‚µ‚Ä‚¢‚éŠî’n‹Ç‚ÌˆÊ’uiˆÜ“xAŒo“xj‚ğæ“¾‚µ‚Ü‚·B
 
 ### SocketOpen
 
