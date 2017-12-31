@@ -59,3 +59,5 @@ Wio LTEのマイコンは、**DFUモード**と**通常モード**の2つのモ�
 マイコンをDFUモードにしておき、"ファイル > スケッチ例 > Wio LTE for Arduino"にあるbasic/LedSetRGBを選択して、開いたスケッチを書き込みます。書き込んだ後にRSTボタンをクリック（通常モードで動作）して、Wio LTE上のLEDがカラフルに点灯すれば正常です。
 
 "dyld: Library now loaded: /opt/local/lib/libusb-1.0.0.dylib"と表示されて書き込みできない場合は、[libusb](Installlibusb-ja)をインストールしてください。
+
+![15](img-ja/15.png)
