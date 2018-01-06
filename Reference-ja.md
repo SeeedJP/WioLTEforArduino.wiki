@@ -27,6 +27,7 @@
 ||[PowerSupplyLTE](Reference-ja#powersupplylte)|
 ||[PowerSupplyGNSS](Reference-ja#powersupplygnss)|
 ||[PowerSupplyGrove](Reference-ja#powersupplygrove)|
+||[PowerSupplySD](Reference-ja#powersupplysd)|
 ||[IsBusy](Reference-ja#isbusy)|
 ||[TurnOnOrReset](Reference-ja#turnonorreset)|
 ||[TurnOff](Reference-ja#turnoff)|
@@ -224,6 +225,22 @@ void PowerSupplyGrove(bool on)
 
 Groveコネクター D20/A4/A6/I2C/UARTの電源供給をオン/オフします。
 > Groveコネクター D38の電源は常時オンです。
+
+### PowerSupplySD
+
+```cpp
+void PowerSupplySD(bool on)
+```
+
+#### 引数
+
+|引数|説明|
+|:--|:--|
+|on|電源供給のオン/オフ。オンしたいときはtrue、オフしたいときはfalseを指定します。|
+
+#### 説明
+
+マイクロSDの電源供給をオン/オフします。
 
 ### IsBusy
 
