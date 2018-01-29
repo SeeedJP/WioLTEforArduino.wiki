@@ -24,7 +24,7 @@ GroveコネクターとSTM32F4マイコン、LTEモジュールが載っており、Arduino IDEで素早く
 ||UDP/TCPクライアント送信|||
 ||UDP/TCPクライアント受信|||
 ||HTTPクライアントGET||ContentType固定[^1]|
-||HTTPクライアントPOST||ContentType固定[^1]|
+||HTTPクライアントPOST|http/ifttt-webhook|ContentType固定[^1]|
 
 [^1]: application/x-www-form-urlencoded
 

@@ -22,13 +22,13 @@
 ||[WioLTE_A5](Reference-ja#wiolte_a5)|
 ||[WIOLTE_TCP](Reference-ja#wiolte_tcp)|
 ||[WIOLTE_UDP](Reference-ja#wiolte_udp)|
-|関数|[Init](Reference-ja#init)|
+|関数|[GetLastError](Reference-ja#getlasterror)|
+||[Init](Reference-ja#init)|
 ||[LedSetRGB](Reference-ja#ledsetrgb)|
 ||[PowerSupplyLTE](Reference-ja#powersupplylte)|
 ||[PowerSupplyGNSS](Reference-ja#powersupplygnss)|
 ||[PowerSupplyGrove](Reference-ja#powersupplygrove)|
 ||[PowerSupplySD](Reference-ja#powersupplysd)|
-||[IsBusy](Reference-ja#isbusy)|
 ||[TurnOnOrReset](Reference-ja#turnonorreset)|
 ||[TurnOff](Reference-ja#turnoff)|
 ||[Sleep](Reference-ja#sleep)|
@@ -42,6 +42,7 @@
 ||[ReceiveSMS](Reference-ja#receivesms)|
 ||[DeleteReceivedSMS](Reference-ja#deletereceivedsms)|
 ||[Activate](Reference-ja#activate)|
+||[Deactivate](Reference-ja#deactivate)|
 ||[SyncTime](Reference-ja#synctime)|
 ||[GetLocation](Reference-ja#getlocation)|
 ||[SocketOpen](Reference-ja#socketopen)|
@@ -145,6 +146,22 @@ WioLTE::SOCKET_UDPの別名です。
 
 ## 関数
 
+### GetLastError
+
+```cpp
+ErrorCodeType GetLastError() const
+```
+
+#### 戻り値
+
+|説明|
+|:--|
+|最後に実行した関数のエラーコードを返します。|
+
+#### 説明
+
+一番最後に実行した関数のエラーコードを返します。エラーが無いときはE_OKを返します。
+
 ### Init
 
 ```cpp
@@ -242,22 +259,6 @@ void PowerSupplySD(bool on)
 
 マイクロSDの電源供給をオン/オフします。
 
-### IsBusy
-
-```cpp
-bool IsBusy() const
-```
-
-#### 戻り値
-
-|説明|
-|:--|
-|LTEモジュールの状態を返します。処理中はtrue、それ以外はfalseを返します。|
-
-#### 説明
-
-Wio LTE上のLTEモジュールの状態を返します。通常は本関数を使うことはありません。
-
 ### TurnOnOrReset
 
 ```cpp
@@ -275,7 +276,7 @@ bool TurnOnOrReset()
 Wio LTE上のLTEモジュールを起動操作します。
 LTEモジュールが電源オンしていないときは電源オン、電源オンしているときはリセットします。
 本関数を実行する前に、LTEモジュールへ電源供給（PowerSupplyLTE）してください。
-本関数を実行した後の、LTEモジュールの操作は5秒以上待ってください。（LTEモジュールの動作が安定するまで待つ。）
+本関数を実行した後の、LTEモジュールの操作は0.5秒以上待ってください。（LTEモジュールの動作が安定するまで待つ。）
 
 ### TurnOff
 
@@ -513,6 +514,22 @@ bool Activate(const char* accessPointName, const char* userName, const char* pas
 #### 説明
 
 指定したAPN、ユーザー名、パスワードを使って、データ通信を有効にします。
+
+### Deactivate
+
+```cpp
+bool Deactivate()
+```
+
+#### 戻り値
+
+|説明|
+|:--|
+|成功したときはtrue、失敗したときはfalseを返します。|
+
+#### 説明
+
+データ通信を無効にします。
 
 ### SyncTime
 
