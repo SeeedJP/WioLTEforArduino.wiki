@@ -79,6 +79,8 @@ pinMode(), digitalRead(), digitalWrite()の引数に使用します。
 GroveコネクターピンA6のピン番号です。
 pinMode(), analogRead(), digitalRead(), digitalWrite()の引数に使用します。
 
+※analogReadを利用する際は `pinMode(WioLTE::A6, INPUT_ANALOG);` を指定してください。（以下同様）
+
 ### WioLTE::A7
 
 GroveコネクターピンA7(A6と同一コネクター)のピン番号です。
@@ -726,3 +728,4 @@ bool HttpPost(const char* url, const char* data, int* responseCode)
 #### 説明
 
 指定したURLへ、HTTP通信でPOSTします。
+
