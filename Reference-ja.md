@@ -51,6 +51,7 @@
 ||[SocketClose](Reference-ja#socketclose)|
 ||[HttpGet](Reference-ja#httpget)|
 ||[HttpPost](Reference-ja#httppost)|
+||[SystemReset](Reference-ja#systemreset)|
 
 ## 定数
 
@@ -79,22 +80,28 @@ pinMode(), digitalRead(), digitalWrite()の引数に使用します。
 GroveコネクターピンA6のピン番号です。
 pinMode(), analogRead(), digitalRead(), digitalWrite()の引数に使用します。
 
-※analogReadを利用する際は `pinMode(WioLTE::A6, INPUT_ANALOG);` を指定してください。（以下同様）
+※analogReadを利用する際は `pinMode(WioLTE::A6, INPUT_ANALOG);` を指定してください。
 
 ### WioLTE::A7
 
 GroveコネクターピンA7(A6と同一コネクター)のピン番号です。
 pinMode(), analogRead(), digitalRead(), digitalWrite()の引数に使用します。
 
+※analogReadを利用する際は `pinMode(WioLTE::A7, INPUT_ANALOG);` を指定してください。
+
 ### WioLTE::A4
 
 GroveコネクターピンA4のピン番号です。
 pinMode(), analogRead(), digitalRead(), digitalWrite()の引数に使用します。
 
+※analogReadを利用する際は `pinMode(WioLTE::A4, INPUT_ANALOG);` を指定してください。
+
 ### WioLTE::A5
 
 GroveコネクターピンA5(A4と同一コネクター)のピン番号です。
 pinMode(), analogRead(), digitalRead(), digitalWrite()の引数に使用します。
+
+※analogReadを利用する際は `pinMode(WioLTE::A5, INPUT_ANALOG);` を指定してください。
 
 ### WioLTE::SOCKET_TCP
 
@@ -210,6 +217,7 @@ void PowerSupplyLTE(bool on)
 
 Wio LTE上のLTEモジュールの電源供給をオン/オフします。
 LTEモジュールは電源供給オンの後に、起動操作（TurnOnOrReset）しないと利用できません。
+本関数を実行した後の、LTEモジュールの操作は0.5秒以上待ってください。（LTEモジュールの動作が安定するまで待つ。）
 
 ### PowerSupplyGNSS
 
@@ -278,7 +286,6 @@ bool TurnOnOrReset()
 Wio LTE上のLTEモジュールを起動操作します。
 LTEモジュールが電源オンしていないときは電源オン、電源オンしているときはリセットします。
 本関数を実行する前に、LTEモジュールへ電源供給（PowerSupplyLTE）してください。
-本関数を実行した後の、LTEモジュールの操作は0.5秒以上待ってください。（LTEモジュールの動作が安定するまで待つ。）
 
 ### TurnOff
 
@@ -729,3 +736,12 @@ bool HttpPost(const char* url, const char* data, int* responseCode)
 
 指定したURLへ、HTTP通信でPOSTします。
 
+### SystemReset
+
+```cpp
+static void SystemReset()
+```
+
+#### 説明
+
+CPUをリセットします。

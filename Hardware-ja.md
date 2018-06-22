@@ -25,7 +25,7 @@
 
 ## SIM
 
-nano SIMとマイクロSDの2in1ソケットを実装しています。
+nano SIMとTFカードの2in1ソケットを実装しています。
 
 nano SIMを差すときは、下図のように端子面を基板側にして挿入してください。
 
@@ -55,4 +55,4 @@ nano SIMを差すときは、下図のように端子面を基板側にして挿入してください。
 ||内蔵SRAM|192Kバイト|
 |LTE|LTE Cat.1|FDD-LTE B1/B3/B8/B18/B19/B26|
 |インターフェイス|SIM|nano SIM (2 in 1 socket)|
-||SD|micro SD (2 in 1 socket)|
+||SD|TFカード (2 in 1 socket)|
