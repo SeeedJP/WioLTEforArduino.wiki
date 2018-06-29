@@ -1,3 +1,3 @@
 # Wio LTE for Arduino
 
-[Japanese](Home-ja)
+This content moved to [here](https://seeedjp.github.io/Wiki/).
